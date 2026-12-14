@@ -5,6 +5,7 @@ I’m currently learning SQL and Machine Learning.
 
 I’m looking to collaborate on anything cool. Finance, Chemistry with a touch of business.
 
+Creative is the difference maker in future development
 Chasing failure is the point of progression. 
 
 <!---
