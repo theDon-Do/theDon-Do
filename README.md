@@ -1,9 +1,9 @@
 - 👋 Hey, I’m @theDon-Do
-Started coding in 2016 - till the new era.
+Started coding in 2016 - till the new era. 
 
-I’m currently learning SQL and Machine Learning.
+I’m currently learning SQL and Machine Learning. 
 
-I’m looking to collaborate on anything cool. Finance, Chemistry with a touch of business.
+I’m looking to collaborate on anything cool. Finance, Chemistry with a touch of business. Touch of code a day. 
 
 Creative is the difference maker in future development
 Chasing failure is the point of progression. 
